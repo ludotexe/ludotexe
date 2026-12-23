@@ -34,6 +34,6 @@ Transforma qualquer foto numa folha de pintura por números e calcula quais tint
 - **Limites por escrito.** Cada projeto diz o que não faz e o que ainda não foi testado.
 - **Segurança desde o projeto.** Se uma ferramenta não pode fazer algo, ela não recebe a permissão.
 
-## O que uso aqui
+## O que uso
 
-Python, JavaScript, HTML, CSS, SVG, GitHub Actions e Playwright.
+Python, RGSS, Arch Linux, HTML, CSS, SVG, GitHub Actions e Playwright.

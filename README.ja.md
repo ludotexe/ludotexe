@@ -34,6 +34,6 @@
 - **限界を明記する。** 各プロジェクトに、できないことと、まだテストしていないことを書いています。
 - **設計段階からの安全性。** してはいけない操作の権限は、ツールに渡しません。
 
-## ここで使っている技術
+## 使っている技術
 
-Python、JavaScript、HTML、CSS、SVG、GitHub Actions、Playwright。
+Python、RGSS、Arch Linux、HTML、CSS、SVG、GitHub Actions、Playwright。

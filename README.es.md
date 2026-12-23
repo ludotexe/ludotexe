@@ -34,6 +34,6 @@ Convierte cualquier foto en una lámina para pintar por números y calcula qué 
 - **Los límites, por escrito.** Cada proyecto dice qué no hace y qué no se ha probado todavía.
 - **Seguridad desde el diseño.** Si una herramienta no debe hacer algo, no recibe el permiso.
 
-## Lo que uso aquí
+## Lo que uso
 
-Python, JavaScript, HTML, CSS, SVG, GitHub Actions y Playwright.
+Python, RGSS, Arch Linux, HTML, CSS, SVG, GitHub Actions y Playwright.

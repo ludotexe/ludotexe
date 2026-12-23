@@ -34,6 +34,6 @@ Turns any photo into a paint-by-numbers sheet and works out which real paints to
 - **Limits in writing.** Each project says what it does not do and what has not been tested.
 - **Safety by design.** If a tool must not do something, it does not get the permission to do it.
 
-## What I use here
+## What I use
 
-Python, JavaScript, HTML, CSS, SVG, GitHub Actions and Playwright.
+Python, RGSS, Arch Linux, HTML, CSS, SVG, GitHub Actions and Playwright.
