@@ -23,7 +23,6 @@ Convierte cualquier foto en una lámina para pintar por números y calcula qué 
 | [**Fëanor**](https://github.com/ludotexe/feanor) | Decide si una tarea repetida merece un script, una skill o un agente, y compara el resultado con no crear nada |
 | [**LeanForge**](https://github.com/ludotexe/leanforge) | Hace que los agentes de programación entreguen el cambio más pequeño que sea completo y seguro |
 | [**Skill Nitpicker**](https://github.com/ludotexe/skill-nitpicker) | Prueba otras skills con peticiones realistas y escribe las correcciones |
-| [**Plumbline**](https://github.com/ludotexe/plumbline) | Da dirección visual a las interfaces y las comprueba en un navegador real |
 | [**ELI5**](https://github.com/ludotexe/eli5) | Explica temas difíciles de forma sencilla, comprobando antes los datos |
 | [**Launchpad**](https://github.com/ludotexe/launchpad) | Escribe READMEs y CI que corresponden a lo que el repositorio tiene de verdad |
 

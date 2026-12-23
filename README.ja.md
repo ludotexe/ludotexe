@@ -23,7 +23,6 @@
 | [**Fëanor**](https://github.com/ludotexe/feanor) | 繰り返す作業に必要なのがスクリプト、スキル、エージェントのどれかを判断し、何も作らない場合と比較する |
 | [**LeanForge**](https://github.com/ludotexe/leanforge) | コーディングエージェントに、完全で安全な最小限の変更を書かせる |
 | [**Skill Nitpicker**](https://github.com/ludotexe/skill-nitpicker) | ほかのスキルを現実的な依頼でテストし、修正案を書く |
-| [**Plumbline**](https://github.com/ludotexe/plumbline) | インターフェースにビジュアルの方向性を与え、実際のブラウザーで確認する |
 | [**ELI5**](https://github.com/ludotexe/eli5) | 事実を確認したうえで、難しい話題をやさしく説明する |
 | [**Launchpad**](https://github.com/ludotexe/launchpad) | リポジトリの実際の内容に合った README と CI を書く |
 

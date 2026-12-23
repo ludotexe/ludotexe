@@ -23,7 +23,6 @@ Transforma qualquer foto numa folha de pintura por números e calcula quais tint
 | [**Fëanor**](https://github.com/ludotexe/feanor) | Decide se uma tarefa repetida merece um script, uma skill ou um agente, e compara o resultado com não criar nada |
 | [**LeanForge**](https://github.com/ludotexe/leanforge) | Faz agentes de programação entregarem a menor mudança que seja completa e segura |
 | [**Skill Nitpicker**](https://github.com/ludotexe/skill-nitpicker) | Testa outras skills com pedidos realistas e escreve as correções |
-| [**Plumbline**](https://github.com/ludotexe/plumbline) | Dá direção visual a interfaces e as confere num navegador real |
 | [**ELI5**](https://github.com/ludotexe/eli5) | Explica temas difíceis de forma simples, conferindo os fatos antes |
 | [**Launchpad**](https://github.com/ludotexe/launchpad) | Escreve READMEs e CI que correspondem ao que o repositório tem de fato |
 
